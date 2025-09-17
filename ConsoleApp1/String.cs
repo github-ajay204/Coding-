@@ -8,12 +8,11 @@ namespace ConsoleApp1
 {
     internal class StringPrograms
     {
-
         public void ReverseOfString()
         {
-            string str = "ajay";
+            string str = "this is a  test";
             string RevStr = string.Empty;
-            for (int i = str.Length ; i > 0; i--)
+            for (int i = str.Length - 1; i >= 0; i--)
             {
                 RevStr += str[i];
             }
@@ -29,7 +28,7 @@ namespace ConsoleApp1
             {
                 RevStr += str[i];
             }
-            if(Temp == RevStr.ToLower())
+            if (Temp == RevStr.ToLower())
             {
                 Console.WriteLine("String is Palindrome");
             }
@@ -92,7 +91,7 @@ namespace ConsoleApp1
             int vowelCount = 0, constantCount = 0;
             foreach (char ch in input.ToLower())
             {
-                if (ch >= 'a' && ch <='z')
+                if (ch >= 'a' && ch <= 'z')
                 {
                     if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
                     {
@@ -104,7 +103,7 @@ namespace ConsoleApp1
                     }
                 }
             }
-            Console.WriteLine("Vowel Count: " + vowelCount + " Constant count " +constantCount);
+            Console.WriteLine("Vowel Count: " + vowelCount + " Constant count " + constantCount);
         }
         public void removeDuplicate()
         {
@@ -136,6 +135,58 @@ namespace ConsoleApp1
                 }
             }
             Console.WriteLine("String after removing duplicates: " + result);
+        }
+        public void RevofSen()
+        {
+            string str = "My name is ajay";
+            string[] words = str.Split(' ');
+            string result = words[0] + " ";
+
+            for (int w = 1; w < words.Length; w++)
+            {
+                string reversedWord = string.Empty;
+                for (int i = words[w].Length - 1; i >= 0; i--)
+                {
+                    reversedWord += words[w][i];
+                }
+                result += reversedWord + " ";
+            }
+
+            result = result.Trim();
+            Console.WriteLine(result);
+            Console.ReadKey();
+        }
+        public void Primeno(int i)
+        {
+            bool isPrime = true;
+            if (i <= 1)
+            {
+                isPrime = false;
+            }
+            else
+            {
+                for (int j = 2; j <= i / 2; j++)
+                {
+                    if (i % j == 0)
+                    {
+                        isPrime = false;
+                        break;
+                    }
+                }
+            }
+            if (isPrime == true)
+                Console.Write("Given no is prime " + i);
+            else
+                Console.Write("Given no not is prime " + i);
+        }
+        public void Fact(int i)
+        {
+            int fact = 1;
+            for (int j = 1; j <= i; j++)
+            {
+                fact *= j;
+            }
+            Console.Write(fact);
         }
     }
 }

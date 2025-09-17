@@ -12,3 +12,4 @@ D:\Learning\MVC\MvcTutorial\InterviewQuestion\ConsoleApp1\obj\Debug\net6.0\refin
 D:\Learning\MVC\MvcTutorial\InterviewQuestion\ConsoleApp1\obj\Debug\net6.0\ConsoleApp1.pdb
 D:\Learning\MVC\MvcTutorial\InterviewQuestion\ConsoleApp1\obj\Debug\net6.0\ConsoleApp1.genruntimeconfig.cache
 D:\Learning\MVC\MvcTutorial\InterviewQuestion\ConsoleApp1\obj\Debug\net6.0\ref\ConsoleApp1.dll
+D:\Learning\MVC\MvcTutorial\InterviewQuestion\ConsoleApp1\obj\Debug\net6.0\ConsoleApp1.sourcelink.json

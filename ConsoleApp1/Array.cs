@@ -8,18 +8,24 @@ namespace ConsoleApp1
 {
     public class ArrayDSA
     {
+        private ArrayDSA()
+        {
+
+        }
         public void MaxMin()
         {
             int[] ArrNo = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
             int MaxNo = ArrNo[0];
             int MinNo = ArrNo[0];
-            for (int i = 0;i< ArrNo.Length; i++) {
+            for (int i = 0; i < ArrNo.Length; i++)
+            {
                 if (ArrNo[i] > MaxNo)
                 {
                     MaxNo = ArrNo[i];
                 }
-                if (ArrNo[i] < MinNo) { 
-                    MinNo = ArrNo[i]; 
+                if (ArrNo[i] < MinNo)
+                {
+                    MinNo = ArrNo[i];
                 }
             }
 
@@ -37,19 +43,6 @@ namespace ConsoleApp1
                 Console.WriteLine(RevArrNo[i]);
             }
             //Console.WriteLine("Reversed Array: " + string.Join(", ", RevArrNo));
-            Console.ReadKey();
-        }
-        public void RevofNo()
-        {
-            int No = 123456;
-            int RevNo = 0;
-            while (No > 0)
-            {
-                int rem = No % 10;
-                RevNo = (RevNo * 10) + rem;
-                No = No / 10;
-            }
-            Console.WriteLine("Reversed Number: " + RevNo);
             Console.ReadKey();
         }
         public void RemoveDuplicatenofromArray()
@@ -90,7 +83,7 @@ namespace ConsoleApp1
         }
         public void FindSecLargNo()
         {
-            int[] arrno = { 10,20,30,40};
+            int[] arrno = { 10, 20, 30, 40 };
             int largno = int.MinValue;
             int Secondlargeno = int.MinValue;
             for (int i = 0; i < arrno.Length; i++)
@@ -100,7 +93,7 @@ namespace ConsoleApp1
                     Secondlargeno = largno;
                     largno = arrno[i];
                 }
-                else if (arrno[i]>Secondlargeno&& arrno[i]!=largno)
+                else if (arrno[i] > Secondlargeno && arrno[i] != largno)
                 {
                     Secondlargeno = arrno[i];
                 }
@@ -108,5 +101,35 @@ namespace ConsoleApp1
             Console.WriteLine("2nd Largest Number: " + Secondlargeno);
             Console.ReadKey();
         }
+        public void MissingNoFromArray()
+        {
+            int[] Arrno = { 1, 2, 3, 5, 6 };
+            int N = Arrno.Length + 1;
+            int xforFull = 0;
+            int xorArray = 0;
+            for (int i = 0; i <= N; i++)
+            {
+                xforFull ^= i;
+            }
+            foreach (var item in Arrno)
+            {
+                xorArray ^= item;
+            }
+            int missno = xforFull ^ xorArray;
+            Console.WriteLine(missno);
+            Console.ReadKey();
+        }
+
+        public void MergeArray()
+        {
+            int[] a = { 1, 1, 2 };
+            int[] b = { 5, 6, 7 };
+            int[] m = { };
+            m = a.Concat(b).ToArray();
+
+            int[] uniqueArray = { m.Length };
+            int uniqcount = 0;
+        }
     }
+
 }
